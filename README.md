@@ -25,9 +25,11 @@
 - [04 — 例子及分錄](docs/04-examples-journal-entries.md)
 - [05 — 呈列及披露清單](docs/05-presentation-disclosure.md)
 - [06 — 更多數字例子](docs/06-numeric-examples.md)
+- [07 — 更多衍生工具產品：TRS、FCN 等](docs/07-more-derivative-products.md)
 - [快速決策流程](docs/decision-flow.md)
 - [Python 計算例子](examples/derivatives_calculator.py)
 - [數字例子重算腳本](examples/numeric_examples.py)
+- [TRS / FCN 等產品數字重算腳本](examples/products_examples.py)
 
 ## 一句話總結
 
@@ -44,6 +46,9 @@
 - 期權（option）
 - 期貨（futures）
 - 嵌入式衍生工具（embedded derivative）
+- 總回報掉期（TRS）、固定票息票據（FCN）、股票掛鈎票據（ELN）
+- 信用違約掉期（CDS）、利率 cap / floor、swaption
+- 商品掉期、accumulator、雙幣投資（DCI）
 
 ## 重要聲明
 
