@@ -24,8 +24,10 @@
 - [03 — 對沖會計](docs/03-hedge-accounting.md)
 - [04 — 例子及分錄](docs/04-examples-journal-entries.md)
 - [05 — 呈列及披露清單](docs/05-presentation-disclosure.md)
+- [06 — 更多數字例子](docs/06-numeric-examples.md)
 - [快速決策流程](docs/decision-flow.md)
 - [Python 計算例子](examples/derivatives_calculator.py)
+- [數字例子重算腳本](examples/numeric_examples.py)
 
 ## 一句話總結
 
