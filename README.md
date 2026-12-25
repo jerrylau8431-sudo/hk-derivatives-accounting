@@ -30,6 +30,7 @@
 - [Python 計算例子](examples/derivatives_calculator.py)
 - [數字例子重算腳本](examples/numeric_examples.py)
 - [TRS / FCN 等產品數字重算腳本](examples/products_examples.py)
+- [Excel 計算模板](templates/README.md)
 
 ## 一句話總結
 
